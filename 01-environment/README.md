@@ -40,7 +40,7 @@ Hello, world!
 
 ## Problems & Solutions
 
-There were no problems during the setup and execution of the rust environment and cargo.
+Theres a one problem that I encountered when I was trying to run the cargo run command. an error message appeared say "error: could not find `Cargo.toml`" so when i researched about it, i found out that i've running the deleted folder in terminal from earlier, so i created new terminal and run the exact folders which contains the Cargo.toml file and it worked.
 
 ## What I Learned
 
