@@ -1,0 +1,1 @@
+C:\Users\rieko\OneDrive\Dokumen\LEARN-FUNDAMENTAL\rust-learning\02-variables-types\target\debug\ch02-variables-types.exe: C:\Users\rieko\OneDrive\Dokumen\LEARN-FUNDAMENTAL\rust-learning\02-variables-types\src\main.rs
