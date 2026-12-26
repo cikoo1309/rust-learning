@@ -16,28 +16,35 @@
 
 ## Toolchain Verification
 
-Record your installed versions here.
+-rustc 1.101.0
+-cargo 1.101.0
+-rustfmt 1.101.0
+-clippy 1.101.0
 
 ## Concepts Learned
 
 Write your understanding of:
-- rustup
-- rustc
-- cargo
-- rustfmt
-- clippy
+- rustup : A tool for managing Rust toolchains.
+- rustc : The Rust compiler that compiles Rust code into executable binaries.
+- cargo : Rust's package manager and build system that simplifies project management, dependency handling, and building.
+- rustfmt : A tool for formatting Rust code according to style guidelines.
+- clippy : A linter for Rust that provides helpful suggestions and warnings to improve code quality.
 
 ## Practical Exercises
 
-Record your commands and their results.
+cargo run
+   Compiling hello-rust v0.1.0 
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.32s                  
+     Running `target\debug\hello-rust.exe`
+Hello, world!
 
 ## Problems & Solutions
 
-Document errors and how you solved them.
+There were no problems during the setup and execution of the rust environment and cargo.
 
 ## What I Learned
 
-Write a summary using your own words.
+I learned how to set up the rust development environment
 
 ## Completion Checklist
 

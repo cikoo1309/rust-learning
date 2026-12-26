@@ -1,0 +1,1 @@
+C:\Users\rieko\OneDrive\Dokumen\LEARN-PROGRAMMING-LANGUAGE\rust-learning\stages\01-environment\hello-rust\target\debug\hello-rust.exe: C:\Users\rieko\OneDrive\Dokumen\LEARN-PROGRAMMING-LANGUAGE\rust-learning\stages\01-environment\hello-rust\src\main.rs
