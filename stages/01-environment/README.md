@@ -16,10 +16,10 @@
 
 ## Toolchain Verification
 
--rustc 1.101.0
--cargo 1.101.0
--rustfmt 1.101.0
--clippy 1.101.0
+- rustc 1.101.0
+- cargo 1.101.0
+- rustfmt 1.101.0
+- clippy 1.101.0
 
 ## Concepts Learned
 
